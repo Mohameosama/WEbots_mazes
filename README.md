@@ -1,10 +1,5 @@
 # ROSBOT CONTROLLER
 
-### Contributors
-- Kareem Kohel
-- Mohamed Badawy
-- Mohamed Ithar
-
 ## Structure
 
 Every folder contains a `rosbot_controller` folder, this is the important folder.
